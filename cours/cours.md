@@ -27,9 +27,9 @@ Cependant, pour une première approche, il me semble nécessaire de comprendre l
 
 Commençons donc par définir ce qu'est une information. Comme ce terme est lui-même complexe à définir, allons au plus basique et commençons par ouvrir un dictionnaire.
 
-> Information : "Élément de connaissance susceptible d'être représenté à l'aide de conventions pour être conservé, traité ou communiqué."
+> Information : "Données susceptibles d'être représentées à l'aide de conventions pour être conservées, traitées ou communiquées."
 
-Cette représentation, c'est la donnée. Pour préciser ce qu'est une donnée, on se contentera ici de prendre les deux exemples de la figure de la diapositive [2.1](https://pierrerousseau.github.io/cours-msi/#/1) : 
+Pour préciser ce qu'est une donnée, on se contentera ici de prendre les deux exemples de la figure de la diapositive [2.1](https://pierrerousseau.github.io/cours-msi/#/1) : 
 
 Le premier pictogramme représente une base de données, le second de simples dossiers. Les deux supports contiennent des données. Ces données, une fois traitées, peuvent être visualisées, par exemple, sous forme de graphique sur un écran ou imprimées sur un fascicule. 
 Un autre point mis en valeur sur cette figure est que, selon la manière que l'on a de les traiter et de les représenter, on peut faire émerger de nouvelles informations qui pourront donc à leur tour être conservées, traitées ou communiquées en tant que données.
