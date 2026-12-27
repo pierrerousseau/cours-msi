@@ -3,7 +3,7 @@ nom-étudiant
 date-emprunt
 no-biblio
 no-auteur
-date-edition
+date-édition
 code-livre
 titre
 nom-auteur
@@ -20,7 +20,7 @@ livre
     no-biblio
     date-emprunt
     no-auteur
-    date-edition
+    date-édition
     titre
     nom-auteur
     principal

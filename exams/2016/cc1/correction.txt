@@ -1,7 +1,7 @@
 no-ticket
 date-ticket
 nb-clients-ticket
-date-debut-bilan-mensuel
+date-début-bilan-mensuel
 date-fin-bilan-mensuel
 no-employé
 salaire
