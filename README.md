@@ -5,6 +5,8 @@
 
 ## Installer reveal.js
 
+Node.js 22.12 ou plus récent est nécessaire.
+
     $ npm install
 
 ## Lancer le serveur de dev
