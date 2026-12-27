@@ -21,7 +21,7 @@
   <g>
     <rect style="fill: #fdf6e3" x="140.8" y="339.2" width="133.8" height="18"/>
     <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="140.8" y="339.2" width="133.8" height="18"/>
-    <text font-size="11.2" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="207.7" y="353.2">Role</text>
+    <text font-size="11.2" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="207.7" y="353.2">Rôle</text>
     <rect style="fill: #fdf6e3" x="140.8" y="357.2" width="133.8" height="52"/>
     <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="140.8" y="357.2" width="133.8" height="52"/>
     <polygon style="fill: #000000" points="143.8,367.2 145.8,370.2 147.8,367.2 145.8,364.2 "/>
@@ -31,7 +31,7 @@
     <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="149.8" y="389.2">nom-personnage</text>
     <line style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x1="149.8" y1="390.8" x2="267.6" y2="390.8"/>
     <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.2; stroke: #000000" cx="145.8" cy="399.2" rx="2" ry="2"/>
-    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="149.8" y="405.2">age-acteur</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="149.8" y="405.2">âge-acteur</text>
   </g>
   <g>
     <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 157.967 258.2 L 254.633,258.2 C 267.98,258.2 278.8,267.154 278.8,278.2 C 278.8,289.246 267.98,298.2 254.633,298.2 L 157.967,298.2 C 144.62,298.2 133.8,289.246 133.8,278.2 C 133.8,267.154 144.62,258.2 157.967,258.2"/>
@@ -62,11 +62,11 @@
   <g>
     <rect style="fill: #fdf6e3" x="502.3" y="341.2" width="133.8" height="18"/>
     <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="502.3" y="341.2" width="133.8" height="18"/>
-    <text font-size="11.2" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="569.2" y="355.2">Role</text>
+    <text font-size="11.2" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="569.2" y="355.2">Rôle</text>
     <rect style="fill: #fdf6e3" x="502.3" y="359.2" width="133.8" height="36"/>
     <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="502.3" y="359.2" width="133.8" height="36"/>
     <polygon style="fill: #000000" points="505.3,369.2 507.3,372.2 509.3,369.2 507.3,366.2 "/>
-    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="511.3" y="375.2">id-role</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="511.3" y="375.2">id-rôle</text>
     <line style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x1="511.3" y1="376.8" x2="629.1" y2="376.8"/>
     <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.2; stroke: #000000" cx="507.3" cy="385.2" rx="2" ry="2"/>
     <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="511.3" y="391.2">nom-personnage</text>
@@ -107,7 +107,7 @@
     <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.2; stroke: #000000" cx="946.3" cy="385.2" rx="2" ry="2"/>
     <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="950.3" y="391.2">nom-acteur</text>
     <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.2; stroke: #000000" cx="946.3" cy="401.2" rx="2" ry="2"/>
-    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="950.3" y="407.2">age-acteur</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="950.3" y="407.2">âge-acteur</text>
   </g>
   <g>
     <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="941.3,385.2 933.2,385.2 933.2,385.2 867.3,385.2 "/>

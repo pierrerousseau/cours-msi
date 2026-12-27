@@ -55,7 +55,7 @@
   <g>
     <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 673.967 106.2 L 770.633,106.2 C 783.98,106.2 794.8,115.154 794.8,126.2 C 794.8,137.246 783.98,146.2 770.633,146.2 L 673.967,146.2 C 660.62,146.2 649.8,137.246 649.8,126.2 C 649.8,115.154 660.62,106.2 673.967,106.2"/>
     <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="722.3" y="130.2">
-      <tspan x="722.3" y="130.2">Ecrire</tspan>
+      <tspan x="722.3" y="130.2">Écrire</tspan>
     </text>
   </g>
 </svg>

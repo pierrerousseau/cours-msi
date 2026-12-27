@@ -121,7 +121,7 @@
                         <script type="text/template">
                         # Analyse systémique
 
-                        Description abstraite du fonctionnement l'entreprise et non sa représentation hiérarchique
+                        Description abstraite du fonctionnement de l'entreprise et non sa représentation hiérarchique
 
                         * le système de **pilotage** : prise de décision
                         * le système **opérant** : réalisation des tâches d'exécution
@@ -179,9 +179,9 @@
                         <script type="text/template">
                         # Pourquoi modéliser ?
 
-                        * Communiquer : parler le même langage pour *réduire les ambiguités*
+                        * Communiquer : parler le même langage pour *réduire les ambiguïtés*
                         * Structurer : rester homogène, *avoir une démarche* pour savoir où on va, gagner du temps
-                        * Comprendre : ne pas négliger les détails pour *réveler des problèmes* moins évidents
+                        * Comprendre : ne pas négliger les détails pour *révéler des problèmes* moins évidents
                         * Documenter : *se souvenir des raisons* pour lesquelles certains choix ont été faits
 
                         </script>
@@ -191,7 +191,7 @@
                         # Merise
 
                         > *Méthode* d'analyse, de conception et de gestion de projet informatique
-                        > [Wikipedia][wiki-merise]
+                        > [Wikipédia][wiki-merise]
 
                         * niveaux d'abstraction
                         * méthodes, outils (formalismes)
@@ -210,8 +210,8 @@
 
                         ![si-cycle-vie](images/si_cycle_vie.svg) 
 
-                        * Cycle de vie : conception, mise en oeuvre, maintenance, déclin
-                        * Cycle de décision : choix fait pendant le cycle de vie
+                        * Cycle de vie : conception, mise en œuvre, maintenance, déclin
+                        * Cycle de décision : choix faits pendant le cycle de vie
                         * Cycle d'*abstraction* : modélisation du SI
                         </script>
                     </section>
@@ -261,7 +261,7 @@
                         lister les informations et leurs flux
 
                         * Existant : collecter *les données* (documents, normes, entretiens)
-                        * Analyse : déterminer les entrées, les sorties et *les flux* des uns aux autres
+                        * Analyse : déterminer les entrées, les sorties et *les flux* des unes aux autres
                         </script>
                     </section>
                     <section data-markdown data-state="exercise" class="needs exercise">
@@ -274,11 +274,11 @@
                     <section data-markdown data-state="solution" class="needs solution">
                         <script type="text/template">
                         ### Exercice 2 : solution (1/2)
-                        Les besoins séléctionnés pour la suite sont :
+                        Les besoins sélectionnés pour la suite sont :
                         * Le boulanger veut établir un bilan de ses bénéfices (ventes - salaires - factures) chaque mois (bénéfices)
-                        * Il désire connaitre les commandes en cours (produits (noms et quantités))
-                        * Il désire connaitre l'état de ses stocks de matière première à tout instant (produits livrés (noms et quantités))
-                        * Il désire connaitre l'état de ses stocks de produits en vente à tout instant (produits vendus (noms et quantités))
+                        * Il désire connaître les commandes en cours (produits (noms et quantités))
+                        * Il désire connaître l'état de ses stocks de matières premières à tout instant (produits livrés (noms et quantités))
+                        * Il désire connaître l'état de ses stocks de produits en vente à tout instant (produits vendus (noms et quantités))
                         * Seuls les vendeurs reçoivent une fiche de paye
                         </script>
                     </section>
@@ -317,7 +317,7 @@
 
                         * une fois la liste établie
                           * supprimer les doublons
-                          * supprmier les données calculées ou composées
+                          * supprimer les données calculées ou composées
                         </script>
                     </section>
                     <section data-markdown class="dd example">
@@ -327,7 +327,7 @@
                         | Mnémonique      | Description                     | Type    | Format      | Divers     | Exemple                 |
                         |:--------------- |:------------------------------- |:------- |:----------- |:---------- |:----------------------- |
                         | id-produit      | identifiant d'un produit        | entier  | -           | séquentiel | 1                       |
-                        | nom-produit     | nom d'un produit                | texte   | 50 car. max | -          | boite de haricots verts |
+                        | nom-produit     | nom d'un produit                | texte   | 50 car. max | -          | boîte de haricots verts |
                         | prix-produit    | prix d'un produit               | décimal | -           | en euros   | 1.52                    |
                         | date-péremption | date de péremption d'un produit | date    | jj/mm/aaaa  | -          | 06/10/2015              |
                         </script>
@@ -432,7 +432,7 @@
                         # DF : construction
 
                         * établir le DF de la *vue globale* du SI (diagramme de contexte)
-                          * voir le SI comme une boite noire 
+                          * voir le SI comme une boîte noire 
                           * ne prendre en compte que ses acteurs externes
                         * établir un nouveau DF à partir des *domaines d'activité* du SI
                           * étendre le diagramme de contexte
@@ -533,7 +533,7 @@
                         |:----------------------- |:---------------------:|:---------:|:-----------------:|:-------------:|:-------------:|:------:|
                         | Gestionnaire de stock   | -                     | -         | avertir commande  | -             | commander     | -      |
                         | -                       | -                     | -         | avertir livraison |               | -             | -      |
-                        | Boulanger               | prévlever             | -         | -                 | ravitailler   | -             | -      |
+                        | Boulanger               | prélever             | -         | -                 | ravitailler   | -             | -      |
                         | Trésorier               | -                     | -         | faire un bilan    | payer salaire | payer facture | -      |
                         | Vendeur                 | -                     | -         | informer ventes   | -             | -             | -      |
                         | Fournisseur             | livrer                | -         | -                 | -             | -             | -      |
@@ -926,7 +926,7 @@
                         * liée à une (réflexive) ou plusieurs entités (binaires ou n-aires)
 
                         * porteuse de *cardinalités*
-                          * occurrence minimale [0, 1] des entités associées
+                          * occurrences minimales [0, 1] des entités associées
                           * occurrences maximales [1, n] des entités associées
 
                         * peut être composée de propriétés
@@ -938,10 +938,10 @@
 
                         * à partir des *messages du MCC*
                         * on démarre avec un MCD vide
-                        * puis, pour chaque données de chaque message
-                          * on choisit une entité du MCD pour le placer
-                            * si on ne trouve aucune entité, on en créé une
-                        * en fonction de contraintes du système, on ajoute les assciations et leurs cardinalités
+                        * puis, pour chaque donnée de chaque message
+                          * on choisit une entité du MCD pour la placer
+                            * si on ne trouve aucune entité, on en crée une
+                        * en fonction des contraintes du système, on ajoute les associations et leurs cardinalités
                         * on *valide* le modèle entité-association créé
                         </script>
                     </section>
@@ -1046,8 +1046,8 @@
 
                         Décrire les **processus** du SI
 
-                        * **Évènement** : apport d'information *déclencheur*
-                        * **Opération** : suite *non-interruptible* d'actions d'une activité
+                        * **Événement** : apport d'information *déclencheur*
+                        * **Opération** : suite *non interruptible* d'actions d'une activité
                         * **Résultat** :  information produite par l'opération
                         </script>
                     </section>
@@ -1144,7 +1144,7 @@
                         <script type="text/template">
                         # MOT : formalisme
 
-                        ![mot-fromalisme](images/mot_formalisme.svg) 
+                        ![mot-formalisme](images/mot_formalisme.svg) 
                         </script>
                     </section>
                     <section data-markdown class="mot example">
@@ -1322,7 +1322,7 @@
                                 </tr>
                             </tbody>
                         </table>
-                        C.L.E.S. : Création. Lecture. Edition. Suppression. (= CRUD en anglais)
+                        C.L.E.S. : Création. Lecture. Édition. Suppression. (= CRUD en anglais)
                     </section>
                     <section data-markdown class="mod">
                         <script type="text/template">
@@ -1521,10 +1521,10 @@
                         <tr> <th> Documents collectés </th> <th> Décisions </th> </tr>
                         <tbody> <tr> <td>
                         <ul>
-                            <li> bons de livraisons (fournisseur, date, numéro du bon de livraison, produits (noms et codes fournisseur) et quantités livrés) </li>
+                            <li> bons de livraison (fournisseur, date, numéro du bon de livraison, produits (noms et codes fournisseur) et quantités livrées) </li>
                             <li> factures (créancier, code créancier pour la facture, date, date de paiement et somme à payer) </li>
-                            <li> tickets de caisse (code barre, date, produits, quantités et prix total payé) </li>
-                            <li> contrats des employés (intitulé, dates de début et de fin, nom, age, adresse et salaire) </li>
+                            <li> tickets de caisse (code-barres, date, produits, quantités et prix total payé) </li>
+                            <li> contrats des employés (intitulé, dates de début et de fin, nom, âge, adresse et salaire) </li>
                             <li> fiches de paye (nom, adresse de l'employé, date de paiement, salaire et prime) </li>
                         </ul>
                         </td>
@@ -1747,7 +1747,7 @@
                         </tr>
                         <tr>
                             <td> code-barre </td>
-                            <td> code barre d'un produit à la vente </td>
+                            <td> code-barres d'un produit à la vente </td>
                             <td> texte </td>
                             <td> 50 car. </td>
                             <td> unique </td>
@@ -1766,7 +1766,7 @@
                             <td> nombre de produits vendus sur un ticket </td>
                             <td> décimal </td>
                             <td> - </td>
-                            <td> penser au demi-baguettes </td>
+                            <td> penser aux demi-baguettes </td>
                             <td> 0.5 </td>
                         </tr>
                         </tbody>
@@ -1982,11 +1982,11 @@
                     <img src="images/exo_13-2.svg" class="big-diagram" alt="diagramme des flux" />
                 </section>
                 <section data-state="solution">
-                    <h5> Modèle de Conceptuel de Communication : Gestion Stock </h5>
+                    <h5> Modèle Conceptuel de Communication : Gestion Stock </h5>
                     <img src="images/exo_13-3.svg" class="big-diagram" alt="MCC stock" />
                 </section>
                 <section data-state="solution">
-                    <h5> Modèle de Conceptuel de Communication : Gestion Stock </h5>
+                    <h5> Modèle Conceptuel de Communication : Gestion Stock </h5>
                     <small class="mcc-detail">
                     <ul> bon de livraison (Fournisseur, Stock)
                         <li> nom-fournisseur </li>
@@ -2020,11 +2020,11 @@
                     </small>
                 </section>
                 <section data-state="solution">
-                    <h5> Modèle de Conceptuel de Communication : Ventes </h5>
+                    <h5> Modèle Conceptuel de Communication : Ventes </h5>
                     <img src="images/exo_13-4.svg" class="big-diagram" alt="MCC ventes" />
                 </section>
                 <section data-state="solution">
-                    <h5> Modèle de Conceptuel de Communication : Ventes </h5>
+                    <h5> Modèle Conceptuel de Communication : Ventes </h5>
                     <small class="mcc-detail">
                     <ul> ticket de caisse (Vendeur, Client)
                         <li> date-émission </li>
@@ -2059,11 +2059,11 @@
                     </small>
                 </section>
                 <section data-state="solution">
-                    <h5> Modèle de Conceptuel de Communication : Trésorerie </h5>
+                    <h5> Modèle Conceptuel de Communication : Trésorerie </h5>
                     <img src="images/exo_13-5.svg" class="big-diagram" alt="MCC trésorerie" />
                 </section>
                 <section data-state="solution">
-                    <h5> Modèle de Conceptuel de Communication : Tésorerie </h5>
+                    <h5> Modèle Conceptuel de Communication : Trésorerie </h5>
                     <small class="mcc-detail">
                     <ul> contrat (Trésorier, Vendeur/Boulanger)
                         <li> intitulé </li>
@@ -2094,63 +2094,63 @@
                     </small>
                 </section>
                 <section data-state="solution">
-                    <h5> Modèle de Conceptuel de Données </h5>
+                    <h5> Modèle Conceptuel de Données </h5>
                     <img src="images/exo_13-6.svg" class="big-diagram" alt="MCD" />
                 </section>
                 <section data-state="solution">
-                    <h5> Modèle de Conceptuel de Traitements : livraison </h5>
+                    <h5> Modèle Conceptuel de Traitements : livraison </h5>
                     <img src="images/exo_13-7.svg" class="big-diagram" alt="MCT livraison" />
                 </section>
                 <section data-state="solution">
-                    <h5> Modèle de Conceptuel de Traitements : mise à jour du stock </h5>
+                    <h5> Modèle Conceptuel de Traitements : mise à jour du stock </h5>
                     <img src="images/exo_13-8.svg" class="big-diagram" alt="MCT maj stock" />
                 </section>
                 <section data-state="solution">
-                    <h5> Modèle de Conceptuel de Traitements : ravitaillement d'un stand </h5>
+                    <h5> Modèle Conceptuel de Traitements : ravitaillement d'un stand </h5>
                     <img src="images/exo_13-9.svg" class="big-diagram" alt="MCT maj stock stand" />
                 </section>
                 <section data-state="solution">
-                    <h5> Modèle de Conceptuel de Traitements : vente </h5>
+                    <h5> Modèle Conceptuel de Traitements : vente </h5>
                     <img src="images/exo_13-10.svg" class="big-diagram" alt="MCT vente" />
                 </section>
                 <section data-state="solution">
-                    <h5> Modèle de Conceptuel de Traitements : paiement facture </h5>
+                    <h5> Modèle Conceptuel de Traitements : paiement facture </h5>
                     <img src="images/exo_13-11a.svg" class="big-diagram" alt="MCT paiement" />
                 </section>
                 <section data-state="solution">
-                    <h5> Modèle de Conceptuel de Traitements : embauche </h5>
+                    <h5> Modèle Conceptuel de Traitements : embauche </h5>
                     <img src="images/exo_13-11.svg" class="big-diagram" alt="MCT nouveau contrat" />
                 </section>
                 <section data-state="solution">
-                    <h5> Modèle de Conceptuel de Traitements : paye </h5>
+                    <h5> Modèle Conceptuel de Traitements : paye </h5>
                     <img src="images/exo_13-12.svg" class="big-diagram" alt="MCT paye" />
                 </section>
                 <section data-state="solution">
-                    <h5> Modèle de Conceptuel de Traitements : bilan </h5>
+                    <h5> Modèle Conceptuel de Traitements : bilan </h5>
                     <img src="images/exo_13-13.svg" class="big-diagram" alt="MCT bilan" />
                 </section>
                 <section data-state="solution">
-                    <h5> Modèle de Organisationnel de Traitements : livraison </h5>
+                    <h5> Modèle Organisationnel de Traitements : livraison </h5>
                     <img src="images/exo_13-14.svg" class="big-diagram" alt="MOT livraison" />
                 </section>
                 <section data-state="solution">
-                    <h5> Modèle de Organisationnel de Traitements : ravitaillement du stock </h5>
+                    <h5> Modèle Organisationnel de Traitements : ravitaillement du stock </h5>
                     <img src="images/exo_13_mot_maj_stock.svg" class="big-diagram" alt="MOT maj stock" />
                 </section>
                 <section data-state="solution">
-                    <h5> Modèle de Organisationnel de Traitements : ravitaillement d'un stand </h5>
+                    <h5> Modèle Organisationnel de Traitements : ravitaillement d'un stand </h5>
                     <img src="images/exo_13-15.svg" class="big-diagram" alt="MOT bilan" />
                 </section>
                 <section data-state="solution">
-                    <h5> Modèle de Organisationnel de Traitements : vente </h5>
+                    <h5> Modèle Organisationnel de Traitements : vente </h5>
                     <img src="images/exo_13-16.svg" class="big-diagram" alt="MOT vente" />
                 </section>
                 <section data-state="solution">
-                    <h5> Modèle de Organisationnel de Traitements : embauche, paye, bilan </h5>
+                    <h5> Modèle Organisationnel de Traitements : embauche, paye, bilan </h5>
                     <img src="images/exo_13-17.svg" class="big-diagram" alt="MOT bilan" />
                 </section>
                 <section data-state="solution">
-                    <h5> Modèle de Organisationnel de Données : sites </h5>
+                    <h5> Modèle Organisationnel de Données : sites </h5>
                     <small>
                     <table>
                         <thead>
@@ -2183,7 +2183,7 @@
                     </small>
                 </section>
                 <section data-state="solution">
-                    <h5> Modèle de Organisationnel de Données : droits d'accès </h1>
+                    <h5> Modèle Organisationnel de Données : droits d'accès </h1>
                     <small>
                     <table>
                         <thead>
@@ -2285,11 +2285,11 @@
                     </small>
                 </section>
                 <section data-state="solution">
-                    <h5> Modèle de Organisationnel de Données : boulangerie </h5>
+                    <h5> Modèle Organisationnel de Données : boulangerie </h5>
                     <img src="images/exo_13-6.svg" class="big-diagram" alt="MOD boulangerie" />
                 </section>
                 <section data-state="solution">
-                    <h5> Modèle de Organisationnel de Données : stand </h5>
+                    <h5> Modèle Organisationnel de Données : stand </h5>
                     <img src="images/exo_13-18.svg" class="big-diagram" alt="MOD stand" />
                 </section-->
                 </section>
@@ -2344,7 +2344,7 @@
                           * renseigner les niveaux d'automatisation des procédures du MOT
                         * définir la visibilité des données (MOD)
                           * déterminer les sites d'accès au SI
-                          * renseigner les droits d'accès par utilisateurs
+                          * renseigner les droits d'accès par utilisateur
                           * détailler la répartition des données sur les différents sites
                         </script>
                     </section>
@@ -2355,7 +2355,7 @@
                         <script type="text/template">
                         # On a vu tout MERISE ?
 
-                        * **NON**, il manque la conception technique (MLD, MPD, MLT, MLPT)
+                        * **NON**, il manque la conception technique (MLD, MPD, MLT, MPT)
                         * **NON**, il manque de nombreux détails (CIF, héritage, ...)
                         * **NON**, il manque la gestion globale du système d'information
                         </script>
@@ -2395,7 +2395,7 @@
 
                         Slides faits avec [Reveal.js](http://lab.hakim.se/reveal-js/)
                     
-                        Icones par [Creative Stall](https://thenounproject.com/creativestall/) et [Ben Rizzo](https://thenounproject.com/tgnsd/)
+                        Icônes par [Creative Stall](https://thenounproject.com/creativestall/) et [Ben Rizzo](https://thenounproject.com/tgnsd/)
                         </script>
                     </section>
                 </section>

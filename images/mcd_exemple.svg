@@ -11,7 +11,7 @@
     <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="21.8" y="41">id-appartement</text>
     <line style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x1="21.8" y1="42.6" x2="139.6" y2="42.6"/>
     <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.2; stroke: #000000" cx="17.8" cy="51" rx="2" ry="2"/>
-    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="21.8" y="57">addresse</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="21.8" y="57">adresse</text>
   </g>
   <g>
     <rect style="fill: #fdf6e3" x="459.6" y="-8.8" width="79.9" height="18"/>
