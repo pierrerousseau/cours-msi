@@ -27,9 +27,9 @@ Cependant, pour une première approche, il me semble nécessaire de comprendre l
 
 Commençons donc par définir ce qu'est une information. Comme ce terme est lui-même complexe à définir, allons au plus basique et commençons par ouvrir un dictionnaire.
 
-    Information : "Données susceptibles d'être représentées à l'aide de conventions pour être conservées, traitées ou communiquées."
+> Information : "Élément de connaissance susceptible d'être représenté à l'aide de conventions pour être conservé, traité ou communiqué."
 
-Pour préciser ce qu'est une donnée, on se contentera ici de prendre les deux exemples de la figure de la diapositive [2.1](https://pierrerousseau.github.io/cours-msi/#/1) : 
+Cette représentation, c'est la donnée. Pour préciser ce qu'est une donnée, on se contentera ici de prendre les deux exemples de la figure de la diapositive [2.1](https://pierrerousseau.github.io/cours-msi/#/1) : 
 
 Le premier pictogramme représente une base de données, le second de simples dossiers. Les deux supports contiennent des données. Ces données, une fois traitées, peuvent être visualisées, par exemple, sous forme de graphique sur un écran ou imprimées sur un fascicule. 
 Un autre point mis en valeur sur cette figure est que, selon la manière que l'on a de les traiter et de les représenter, on peut faire émerger de nouvelles informations qui pourront donc à leur tour être conservées, traitées ou communiquées en tant que données.
@@ -38,7 +38,7 @@ Un autre point mis en valeur sur cette figure est que, selon la manière que l'o
 
 Après cette première définition, continuons de la même manière sur la notion de système.
 
-    Système : "Ensemble d'éléments considérés dans leurs relations à l'intérieur d'un tout fonctionnant de manière unitaire."
+> Système : "Ensemble d'éléments considérés dans leurs relations à l'intérieur d'un tout fonctionnant de manière unitaire."
 
 Ce qui nous intéresse ici, c'est la vision d'un système selon deux points de vue. En interne, le système est vu selon les relations entre ses éléments, chacune ayant sa fonction. En externe, le système est un tout ayant une ou plusieurs fonctions communes à tous ses éléments.
 
@@ -46,7 +46,7 @@ Ce qui nous intéresse ici, c'est la vision d'un système selon deux points de v
 
 Maintenant que nous avons étudié les deux mots composant le terme "système d'information", il ne nous reste qu'à les rassembler pour trouver une définition qui sera sans doute très proche de celle donnée par R. De Courcy :
 
-    Système d'information : "Un système d'information est un ensemble organisé de ressources permettant de collecter, stocker, traiter et diffuser de l'information"
+> Système d'information : "Un système d'information est un ensemble organisé de ressources permettant de collecter, stocker, traiter et diffuser de l'information"
 
 Définition qui m'a semblé admise par la plus grande partie de ceux cherchant à comprendre la gestion de ce type de système et qui nous permet d'avoir une idée générale de ce qu'est un système d'information.
 
@@ -267,9 +267,9 @@ La matrice de droits se construit simplement en donnant pour chaque acteur du sy
 ## Modèle Organisationnel de Traitement (MOT)
 
 Le MOT, comme le MOD pour le MCD, est une extension du MCT permettant de prendre en compte de nouveaux éléments à définir au niveau du MCT sans gêner la conception de celui-ci. 
-Nous y ajoutons donc la définition des postes de travail, l'ordre d'exécution des phases (regroupement de processus) ainsi que le degré d'automatisation des différentes opérations. Régler ces questions au moment de l'élaboration du MCT ne ferait qu'ajouter du bruit à celle-ci, on le fait donc ici dans un deuxième temps.
+Nous y ajoutons donc la définition des postes de travail, l'ordre d'exécution des phases (tout ou partie d'une opération du MCT, réalisée à un même poste de travail) ainsi que le degré d'automatisation des différentes opérations. Régler ces questions au moment de l'élaboration du MCT ne ferait qu'ajouter du bruit à celle-ci, on le fait donc ici dans un deuxième temps.
 
-On le construit donc naturellement en se basant sur le MCT, en regroupant les processus et en y ajoutant les informations nécessaires.
+On le construit donc naturellement en se basant sur le MCT, en regroupant les processus en procédures et en y ajoutant les informations nécessaires.
 
 
 ## Conclusion

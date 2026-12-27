@@ -1,6 +1,3 @@
-.reveal .slides {
-    width: 90% !important;
-}
 .reveal a {
     color: #77beee;
 }
@@ -78,10 +75,24 @@
     font-size: smaller;
 }
 
-.reveal .dd.example table,
 .reveal .mod.solution table
 {
     font-size: smaller;
+}
+
+/* tableaux trop grands pour le cadre des diapositives (960x700) */
+.reveal .dd.example table {
+    font-size: .72em;
+}
+.reveal .slides table.compact {
+    font-size: .62em;
+}
+.reveal .slides .solution table.compact {
+    font-size: .7em;
+}
+.reveal .slides .solution table.compact th,
+.reveal .slides .solution table.compact td {
+    padding: .04em .5em;
 }
 
 .later td {
@@ -172,7 +183,7 @@ small.mcc-detail ul {
 
 .reveal section .summary ul {
     font-size: .8em;
-    margin-bottom: .5em
+    margin-bottom: .2em
 }
 
 text {

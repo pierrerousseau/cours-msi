@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/PR-SVG-20010719/DTD/svg10.dtd">
-<svg width="31cm" height="17cm" viewBox="160 604 606 339" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="30.5cm" height="16.55cm" viewBox="158 602 610 331" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <g id="Arrière-plan"/>
   <g id="Arrière-plan">
     <g>
       <rect style="fill: #81d8d0; fill-opacity: 1; stroke-opacity: 1; stroke-width: 2; stroke: #000000" x="223.026" y="604.2" width="110.7" height="18"/>
@@ -13,40 +14,39 @@
       <text font-size="12.8" style="fill: #000000; fill-opacity: 1; stroke: none;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="232.026" y="654.2">date-ticket</text>
     </g>
     <g>
-      <rect style="fill: #81d8d0; fill-opacity: 1; stroke-opacity: 1; stroke-width: 2; stroke: #000000" x="196.076" y="873.2" width="164.6" height="18"/>
-      <text font-size="11.2" style="fill: #000000; fill-opacity: 1; stroke: none;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="278.376" y="887.2">Produit vendu</text>
-      <rect style="fill: #81d8d0; fill-opacity: 1; stroke-opacity: 1; stroke-width: 2; stroke: #000000" x="196.076" y="891.2" width="164.6" height="52"/>
-      <polygon style="fill: #000000; fill-opacity: 1; stroke: none" fill-rule="evenodd" points="199.076,901.2 201.076,904.2 203.076,901.2 201.076,898.2 "/>
-      <text font-size="12.8" style="fill: #000000; fill-opacity: 1; stroke: none;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="205.076" y="907.2">id-produit-vendu</text>
-      <line style="fill: none; stroke-opacity: 1; stroke-width: 1; stroke: #000000" x1="205.076" y1="908.8" x2="353.676" y2="908.8"/>
-      <ellipse style="fill: none; stroke-opacity: 1; stroke-width: 0.2; stroke: #000000" cx="201.076" cy="917.2" rx="2" ry="2"/>
-      <text font-size="12.8" style="fill: #000000; fill-opacity: 1; stroke: none;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="205.076" y="923.2">nom-produit-vendu</text>
-      <ellipse style="fill: none; stroke-opacity: 1; stroke-width: 0.2; stroke: #000000" cx="201.076" cy="933.2" rx="2" ry="2"/>
-      <text font-size="12.8" style="fill: #000000; fill-opacity: 1; stroke: none;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="205.076" y="939.2">prix-produit-vendu</text>
+      <rect style="fill: #81d8d0; fill-opacity: 1; stroke-opacity: 1; stroke-width: 2; stroke: #000000" x="199.926" y="873.2" width="156.9" height="18"/>
+      <text font-size="11.2" style="fill: #000000; fill-opacity: 1; stroke: none;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="278.376" y="887.2">Produit-vendu</text>
+      <rect style="fill: #81d8d0; fill-opacity: 1; stroke-opacity: 1; stroke-width: 2; stroke: #000000" x="199.926" y="891.2" width="156.9" height="36"/>
+      <polygon style="fill: #000000; fill-opacity: 1; stroke: none" fill-rule="evenodd" points="202.926,901.2 204.926,904.2 206.926,901.2 204.926,898.2 "/>
+      <text font-size="12.8" style="fill: #000000; fill-opacity: 1; stroke: none;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="208.926" y="907.2">id-produit-vendu</text>
+      <line style="fill: none; stroke-opacity: 1; stroke-width: 1; stroke: #000000" x1="208.926" y1="908.8" x2="349.826" y2="908.8"/>
+      <ellipse style="fill: none; stroke-opacity: 1; stroke-width: 0.2; stroke: #000000" cx="204.926" cy="917.2" rx="2" ry="2"/>
+      <text font-size="12.8" style="fill: #000000; fill-opacity: 1; stroke: none;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="208.926" y="923.2">nom-produit-vendu</text>
     </g>
     <g>
-      <path style="fill: none; stroke-opacity: 1; stroke-width: 2; stroke: #000000" d="M 201.325 735.2 L 355.425,735.2 C 376.702,735.2 393.95,747.288 393.95,762.2 C 393.95,777.112 376.702,789.2 355.425,789.2 L 201.325,789.2 C 180.048,789.2 162.8,777.112 162.8,762.2 C 162.8,747.288 180.048,735.2 201.325,735.2"/>
-      <text font-size="12.8" style="fill: #000000; fill-opacity: 1; stroke: none;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="278.375" y="750.2">
-        <tspan x="278.375" y="750.2">Vendre</tspan>
-        <tspan x="278.375" y="766.2"></tspan>
-        <tspan x="278.375" y="782.2">quantité-produit-vendu</tspan>
+      <path style="fill: none; stroke-opacity: 1; stroke-width: 2; stroke: #000000" d="M 201.325 724.2 L 355.425,724.2 C 376.702,724.2 393.95,741.213 393.95,762.2 C 393.95,783.187 376.702,800.2 355.425,800.2 L 201.325,800.2 C 180.048,800.2 162.8,783.187 162.8,762.2 C 162.8,741.213 180.048,724.2 201.325,724.2"/>
+      <text font-size="12.8" style="fill: #000000; fill-opacity: 1; stroke: none;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="278.375" y="744.6">
+        <tspan x="278.375" y="744.6">Vendre</tspan>
+        <tspan x="278.375" y="760.6"></tspan>
+        <tspan x="278.375" y="776.6">prix-produit-vendu</tspan>
+        <tspan x="278.375" y="792.6">quantité-produit-vendu</tspan>
       </text>
     </g>
     <g>
-      <polyline style="fill: none; stroke-opacity: 1; stroke-width: 2; stroke: #000000" points="278.376,658.2 278.376,696.7 278.375,696.7 278.375,735.2 "/>
+      <polyline style="fill: none; stroke-opacity: 1; stroke-width: 2; stroke: #000000" points="278.376,658.2 278.376,691.2 278.375,691.2 278.375,724.2 "/>
       <text font-size="9.6" style="fill: #000000; fill-opacity: 1; stroke: none;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="282.376" y="670.2">1,n</text>
     </g>
     <g>
-      <polyline style="fill: none; stroke-opacity: 1; stroke-width: 2; stroke: #000000" points="278.376,789.2 278.528,789.2 278.528,873.2 278.376,873.2 "/>
+      <polyline style="fill: none; stroke-opacity: 1; stroke-width: 2; stroke: #000000" points="278.376,800.2 278.528,800.2 278.528,873.2 278.376,873.2 "/>
       <text font-size="9.6" style="fill: #000000; fill-opacity: 1; stroke: none;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="282.376" y="869.2">0,n</text>
     </g>
-    <line style="fill: none; stroke-opacity: 1; stroke-width: 2; stroke: #000000" x1="162.8" y1="762.2" x2="393.95" y2="762.2"/>
+    <line style="fill: none; stroke-opacity: 1; stroke-width: 2; stroke: #000000" x1="164.2" y1="752" x2="392.54" y2="752"/>
     <g>
-      <path style="fill: none; stroke-opacity: 1; stroke-width: 2; stroke: #000000" d="M 475.1 874.2 L 637.65,874.2 C 660.093,874.2 678.287,886.288 678.287,901.2 C 678.287,916.112 660.093,928.2 637.65,928.2 L 475.1,928.2 C 452.656,928.2 434.462,916.112 434.462,901.2 C 434.462,886.288 452.656,874.2 475.1,874.2"/>
-      <text font-size="12.8" style="fill: #000000; fill-opacity: 1; stroke: none;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="556.375" y="889.2">
-        <tspan x="556.375" y="889.2">Ravitailler</tspan>
-        <tspan x="556.375" y="905.2"></tspan>
-        <tspan x="556.375" y="921.2">quantité-produit-fourni</tspan>
+      <path style="fill: none; stroke-opacity: 1; stroke-width: 2; stroke: #000000" d="M 471.249 874.2 L 641.499,874.2 C 665.005,874.2 684.061,886.288 684.061,901.2 C 684.061,916.112 665.005,928.2 641.499,928.2 L 471.249,928.2 C 447.742,928.2 428.686,916.112 428.686,901.2 C 428.686,886.288 447.742,874.2 471.249,874.2"/>
+      <text font-size="12.8" style="fill: #000000; fill-opacity: 1; stroke: none;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="556.373" y="891.6">
+        <tspan x="556.373" y="891.6">Ravitailler</tspan>
+        <tspan x="556.373" y="907.6"></tspan>
+        <tspan x="556.373" y="923.6">quantité-produit-ravitaillé</tspan>
       </text>
     </g>
     <g>
@@ -60,18 +60,18 @@
       <text font-size="12.8" style="fill: #000000; fill-opacity: 1; stroke: none;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="478.8" y="824.2">date-ravitaillement</text>
     </g>
     <g>
-      <polyline style="fill: none; stroke-opacity: 1; stroke-width: 2; stroke: #000000" points="555.95,828.2 556,828.2 556,874.2 556.375,874.2 "/>
-      <text font-size="9.6" style="fill: #000000; fill-opacity: 1; stroke: none;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="552.375" y="870.2">1,n</text>
+      <polyline style="fill: none; stroke-opacity: 1; stroke-width: 2; stroke: #000000" points="555.95,828.2 556,828.2 556,874.2 556.374,874.2 "/>
+      <text font-size="9.6" style="fill: #000000; fill-opacity: 1; stroke: none;text-anchor:end;font-family:monospace;font-style:normal;font-weight:normal" x="552.374" y="870.2">1,n</text>
     </g>
     <g>
-      <polyline style="fill: none; stroke-opacity: 1; stroke-width: 2; stroke: #000000" points="434.462,901.2 398,901.2 398,901.2 360.676,901.2 "/>
-      <text font-size="9.6" style="fill: #000000; fill-opacity: 1; stroke: none;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="364.676" y="897.2">1,n</text>
+      <polyline style="fill: none; stroke-opacity: 1; stroke-width: 2; stroke: #000000" points="428.686,901.2 392,901.2 392,901.2 356.826,901.2 "/>
+      <text font-size="9.6" style="fill: #000000; fill-opacity: 1; stroke: none;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="360.826" y="897.2">1,n</text>
     </g>
-    <line style="fill: none; stroke-opacity: 1; stroke-width: 2; stroke: #000000" x1="434.462" y1="901.2" x2="678.288" y2="901.2"/>
+    <line style="fill: none; stroke-opacity: 1; stroke-width: 2; stroke: #000000" x1="428.686" y1="901.2" x2="684.062" y2="901.2"/>
     <g>
       <path style="fill: none; stroke-opacity: 1; stroke-width: 2; stroke: #000000" d="M 517 700 L 593.8,700 C 604.404,700 613,709.561 613,721.355 C 613,733.148 604.404,742.709 593.8,742.709 L 517,742.709 C 506.396,742.709 497.8,733.148 497.8,721.355 C 497.8,709.561 506.396,700 517,700"/>
-      <text font-size="12.8" style="fill: #000000; fill-opacity: 1; stroke: none;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="555.4" y="725.355">
-        <tspan x="555.4" y="725.355">Fournir</tspan>
+      <text font-size="12.8" style="fill: #000000; fill-opacity: 1; stroke: none;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="555.4" y="727.755">
+        <tspan x="555.4" y="727.755">Fournir</tspan>
       </text>
     </g>
     <g>
@@ -84,7 +84,7 @@
     </g>
     <g>
       <polyline style="fill: none; stroke-opacity: 1; stroke-width: 2; stroke: #000000" points="555.4,742.71 556,742.71 556,774.2 555.95,774.2 "/>
-      <text font-size="9.6" style="fill: #000000; fill-opacity: 1; stroke: none;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="559.95" y="770.2">1,1</text>
+      <text font-size="9.6" style="fill: #000000; fill-opacity: 1; stroke: none;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="559.95" y="770.2">0,1</text>
     </g>
     <g>
       <polyline style="fill: none; stroke-opacity: 1; stroke-width: 2; stroke: #000000" points="609.8,652.2 555,652.2 555,700 555.4,700 "/>

@@ -332,7 +332,7 @@
     <line style="fill: none; stroke-opacity: 1; stroke-width: 2; stroke: #000000" x1="937.304" y1="1203.71" x2="1150.5" y2="1202.8"/>
     <g>
       <polyline style="fill: none; stroke-opacity: 1; stroke-width: 2; stroke: #000000" points="513.8,1126 514.4,1126 514.4,1157 513.95,1157 "/>
-      <text font-size="9.6" style="fill: #000000; fill-opacity: 1; stroke: none;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="517.95" y="1153">1,1</text>
+      <text font-size="9.6" style="fill: #000000; fill-opacity: 1; stroke: none;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="517.95" y="1153">0,1</text>
     </g>
     <g>
       <path style="fill: none; stroke-opacity: 1; stroke-width: 2; stroke: #000000" d="M 476 1080.8 L 552.8,1080.8 C 563.404,1080.8 572,1090.36 572,1102.15 C 572,1113.95 563.404,1123.51 552.8,1123.51 L 476,1123.51 C 465.396,1123.51 456.8,1113.95 456.8,1102.15 C 456.8,1090.36 465.396,1080.8 476,1080.8"/>
